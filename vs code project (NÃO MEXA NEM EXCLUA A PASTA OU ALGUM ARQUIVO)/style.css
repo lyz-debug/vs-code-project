@@ -1,0 +1,101 @@
+/* Reset básico para limpar margens padrões dos navegadores */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #160A10; /* Fundo vinho ultra escuro / quase preto */
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #F4DDED; /* Texto claro com um leve toque rosado */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container no estilo Card do MIUIX / Material 3 Expressive */
+.card-container {
+    background-color: #25121B; /* Tom de amora fechado para o card */
+    max-width: 400px;
+    width: 100%;
+    border-radius: 32px; /* Cantos super arredondados marcantes */
+    padding: 36px 24px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4); /* Sombra para dar profundidade */
+    border: 1px solid rgba(255, 177, 200, 0.05); /* Borda cirúrgica sutil em tom rosa */
+}
+
+/* Estilização da Imagem de Perfil */
+.profile-img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%; /* Imagem redonda */
+    object-fit: cover;
+    margin-bottom: 20px;
+    border: 3px solid #FFB1C8; /* Borda rosa-chiclete suave (Material 3) */
+    box-shadow: 0 4px 15px rgba(255, 177, 200, 0.25);
+}
+
+/* Tipografia */
+h1 {
+    color: #FFB1C8; /* Rosa de destaque principal */
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+}
+
+.description {
+    color: #EACFDF; /* Texto de apoio levemente rosado */
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.description span {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    display: block;
+    margin-top: 4px;
+}
+
+/* Grupo de Botões (Links) */
+.links-group {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 24px;
+}
+
+/* Botões estilo Tonal Button do Material 3 */
+.btn-link {
+    display: block;
+    background-color: #3D1D2A; /* Fundo do botão em vermelho queimado escuro */
+    color: #FFD9E2; /* Texto do botão em rosa bem claro */
+    text-decoration: none;
+    padding: 16px;
+    border-radius: 16px; /* Cantos arredondados expressivos */
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: all 0.2s cubic-bezier(0.2, 0, 0, 1); /* Animação elástica */
+}
+
+/* Efeitos de Interação (Hover e Active) */
+.btn-link:hover {
+    background-color: #542B3C; /* Fica um pouco mais claro ao passar o mouse */
+    transform: translateY(-2px); /* Flutuação leve */
+}
+
+.btn-link:active {
+    transform: translateY(0) scale(0.98); /* Efeito de clique físico */
+}
+
+/* Rodapé */
+footer p {
+    color: #9C8E96; /* Cinza rosado para o copyright */
+    font-size: 0.75rem;
+    margin-top: 12px;
+}
